@@ -1,0 +1,21 @@
+# Node / Website
+website/node_modules/
+website/dist/
+website/.env.local
+
+# Python / Admin App
+admin-app/__pycache__/
+admin-app/core/__pycache__/
+admin-app/tests/__pycache__/
+admin-app/venv/
+admin-app/.venv/
+admin-app/build/
+admin-app/dist/
+admin-app/*.spec
+
+# Private local admin data (history, backups, local config)
+admin-app/admin_data/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#131D33" />
+  <rect x="28" y="28" width="544" height="744" fill="none" stroke="#C59B43" stroke-width="6" />
+  <rect x="54" y="54" width="492" height="692" fill="#1B2845" stroke="#7C1928" stroke-width="5" />
+  <g stroke="#C59B43" stroke-width="2.5">
+    <rect x="82" y="88" width="206" height="190" fill="#7C1928" />
+    <rect x="312" y="88" width="206" height="190" fill="#F4EAD5" />
+    <rect x="82" y="302" width="206" height="190" fill="#F4EAD5" />
+    <rect x="312" y="302" width="206" height="190" fill="#7C1928" />
+    <rect x="82" y="516" width="206" height="190" fill="#7C1928" />
+    <rect x="312" y="516" width="206" height="190" fill="#F4EAD5" />
+  </g>
+  <g fill="#C59B43" opacity="0.85">
+    <circle cx="185" cy="183" r="34" />
+    <circle cx="415" cy="183" r="34" fill="#131D33" />
+    <circle cx="185" cy="397" r="34" fill="#131D33" />
+    <circle cx="415" cy="397" r="34" />
+    <circle cx="185" cy="611" r="34" />
+    <circle cx="415" cy="611" r="34" fill="#131D33" />
+  </g>
+  <text x="300" y="762" text-anchor="middle" fill="#F9F4EA" font-family="Tahoma, sans-serif" font-size="18">نمونه طرح خشتی — فرش ممقانی</text>
+</svg>

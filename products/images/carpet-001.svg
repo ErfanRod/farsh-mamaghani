@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#6B1422" />
+  <rect x="28" y="28" width="544" height="744" fill="none" stroke="#C59B43" stroke-width="6" />
+  <rect x="46" y="46" width="508" height="708" fill="#520E19" stroke="#E6C97A" stroke-width="2" stroke-dasharray="8 6" />
+  <rect x="74" y="74" width="452" height="652" fill="#7C1928" stroke="#C59B43" stroke-width="3" />
+  <g fill="none" stroke="#DFC078" stroke-width="2.5" opacity="0.85">
+    <circle cx="300" cy="400" r="145" />
+    <circle cx="300" cy="400" r="95" />
+    <path d="M300 180 L355 400 L300 620 L245 400 Z" fill="#131D33" fill-opacity="0.45" />
+    <path d="M135 400 L300 345 L465 400 L300 455 Z" fill="#131D33" fill-opacity="0.45" />
+    <circle cx="300" cy="210" r="24" fill="#C59B43" fill-opacity="0.35" />
+    <circle cx="300" cy="590" r="24" fill="#C59B43" fill-opacity="0.35" />
+    <circle cx="155" cy="220" r="18" />
+    <circle cx="445" cy="220" r="18" />
+    <circle cx="155" cy="580" r="18" />
+    <circle cx="445" cy="580" r="18" />
+  </g>
+  <text x="300" y="758" text-anchor="middle" fill="#F9F4EA" font-family="Tahoma, sans-serif" font-size="18">نمونه طرح افشان — فرش ممقانی</text>
+</svg>

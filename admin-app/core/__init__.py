@@ -1,0 +1,1 @@
+# Core package for Farsh Mamaghani Local Admin Application

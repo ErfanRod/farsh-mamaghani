@@ -1,0 +1,44 @@
+[
+  {
+    "id": "carpet-001",
+    "name": "فرش دستباف طرح افشان شاه‌عباسی",
+    "image": "carpet-001.svg",
+    "images": [
+      "carpet-001.svg"
+    ],
+    "price": 25000000,
+    "currency": "TOMAN",
+    "dimensions": "3 × 2 متر",
+    "description": "فرش دستباف اصیل ایرانی با نقش افشان شاه‌عباسی، بافت ریزبافت با پشم مرینوس اعلا و رنگرزی کاملاً گیاهی در طیف لاکی و کرم.",
+    "category": "افشان",
+    "is_active": true
+  },
+  {
+    "id": "carpet-002",
+    "name": "فرش دستباف طرح لچک ترنج تبریز",
+    "image": "carpet-002.svg",
+    "images": [
+      "carpet-002.svg"
+    ],
+    "price": 42000000,
+    "currency": "TOMAN",
+    "dimensions": "4 × 3 متر",
+    "description": "شاهکار هنر بافندگان تبریز با ترنج مرکزی باشکوه، حاشیه اسلیمی طلایی و گل‌ابریشم ظریف؛ مناسب فضاهای رسمی و کلاسیک.",
+    "category": "لچک ترنج",
+    "is_active": true
+  },
+  {
+    "id": "carpet-003",
+    "name": "فرش دستباف طرح خشتی سرمه‌ای",
+    "image": "carpet-003.svg",
+    "images": [
+      "carpet-003.svg"
+    ],
+    "price": 34500000,
+    "currency": "TOMAN",
+    "dimensions": "3.5 × 2.5 متر",
+    "description": "طرح اصیل خشتی با قاب‌های منظم از نقوش سرو، گل و مرغ و درخت زندگی روی زمینه سرمه‌ای عمیق با دوام و تراکم بالا.",
+    "category": "خشتی",
+    "is_active": true
+  }
+]
